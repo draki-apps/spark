@@ -46,8 +46,8 @@ importers:
         specifier: ^2.1.10
         version: 2.1.10(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@thesvg/react':
-        specifier: ^3.3.12
-        version: 3.4.1(react@19.3.1)
+        specifier: ^4.1.11
+        version: 4.1.11(react@19.3.1)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -288,8 +288,8 @@ packages:
   '@shikijs/vscode-textmate@10.1.0':
     resolution: {integrity: sha512-cVBuhDQjBZaNMTwBquYfPydrUP+E3hE6oYGasx8h6ZrODIM7/r+gxLDXdd66oszbrggZHEntdE6j+5gYIVyMWQ==}
 
-  '@thesvg/react@3.4.1':
-    resolution: {integrity: sha512-LEMkBJDp5o3eWXvKRn+MerGWby2J3HtPgpax8SNEyjDnfiLN+dapt8AqqZr1B+YsvnECB9Ct1cdzr6cBNE60rQ==}
+  '@thesvg/react@4.1.11':
+    resolution: {integrity: sha512-wq7Wf2QbXowEkkGR224zah2h93w7fgV+SozBZKnh41JccS43fNCsJrJjje7xExQ/r3FeqgslbJj40CcqaDIdWA==}
     engines: {node: '>=18'}
     peerDependencies:
       react: '>=18'
@@ -1071,7 +1071,7 @@ snapshots:
 
   '@shikijs/vscode-textmate@10.1.0': {}
 
-  '@thesvg/react@3.4.1(react@19.3.1)':
+  '@thesvg/react@4.1.11(react@19.3.1)':
     dependencies:
       react: 19.3.1
 
