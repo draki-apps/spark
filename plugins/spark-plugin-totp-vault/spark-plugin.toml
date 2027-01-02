@@ -1,6 +1,6 @@
 id = "totp-vault"
 name = "TOTP Vault"
-version = "0.3.1"
+version = "0.3.2"
 description = "Encrypted TOTP codes, passwords, and Ed25519 keys"
 entry = "spark_plugin_totp_vault.wasm"
 trigger = "otp"

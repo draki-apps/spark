@@ -1,6 +1,6 @@
 id = "live-grep"
 name = "Live Grep"
-version = "0.3.1"
+version = "0.3.2"
 description = "Search file contents in the current directory with ripgrep"
 entry = "spark_plugin_live_grep.wasm"
 trigger = "rg"

@@ -1,6 +1,6 @@
 id = "quicklinks"
 name = "Quicklinks"
-version = "0.3.1"
+version = "0.3.2"
 description = "Open saved links, search templates, and local paths"
 entry = "spark_plugin_quicklinks.wasm"
 trigger = "ql"

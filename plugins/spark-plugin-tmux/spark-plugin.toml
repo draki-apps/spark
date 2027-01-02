@@ -1,6 +1,6 @@
 id = "tmux"
 name = "tmux"
-version = "0.3.1"
+version = "0.3.2"
 description = "Use the focused tmux pane's directory as terminal context and jump to any tmux pane"
 entry = "spark_plugin_tmux.wasm"
 trigger = "tmux"

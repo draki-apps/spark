@@ -1,6 +1,6 @@
 id = "editor-projects"
 name = "Editor Projects"
-version = "0.3.1"
+version = "0.3.2"
 description = "Open recent VS Code, Cursor, Windsurf, Zed, and JetBrains projects"
 entry = "spark_plugin_editor_projects.wasm"
 trigger = "proj"

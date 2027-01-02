@@ -1,6 +1,6 @@
 id = "ai"
 name = "AI Chat & Models"
-version = "0.3.1"
+version = "0.3.2"
 description = "Run Quick AI commands (fix, summarize, explain, translate, concise) inline or open AI chat sessions"
 entry = "spark_plugin_ai.wasm"
 trigger = "gpt"

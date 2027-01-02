@@ -1,6 +1,6 @@
 id = "pkg-registry"
 name = "Package Registry"
-version = "0.3.1"
+version = "0.3.2"
 description = "Search crates.io and npm, then audit or update manifests"
 entry = "spark_plugin_pkg_registry.wasm"
 trigger = "crate"

@@ -1,6 +1,6 @@
 id = "image-tools"
 name = "Image Tools"
-version = "0.3.1"
+version = "0.3.2"
 description = "Scan, convert, resize, strip EXIF, and export images to PDF"
 entry = "spark_plugin_image_tools.wasm"
 trigger = "img"

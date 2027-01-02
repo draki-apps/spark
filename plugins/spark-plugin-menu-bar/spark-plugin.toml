@@ -1,6 +1,6 @@
 id = "menu-bar"
 name = "Menu Bar Search"
-version = "0.3.1"
+version = "0.3.2"
 description = "Find and run menu commands in the frontmost app"
 entry = "spark_plugin_menu_bar.wasm"
 trigger = "menu"

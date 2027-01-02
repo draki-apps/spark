@@ -1,6 +1,6 @@
 id = "qr-code"
 name = "QR Code"
-version = "0.3.1"
+version = "0.3.2"
 description = "Generate scannable QR codes from active browser URL or text"
 entry = "spark_plugin_qr.wasm"
 trigger = "qr"

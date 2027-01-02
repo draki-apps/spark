@@ -1,6 +1,6 @@
 id = "k8s-manager"
 name = "Kubernetes"
-version = "0.3.1"
+version = "0.3.2"
 description = "Switch contexts & namespaces, exec into pods, and port-forward"
 entry = "spark_plugin_k8s.wasm"
 trigger = "k8s"

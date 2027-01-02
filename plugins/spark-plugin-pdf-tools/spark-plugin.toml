@@ -1,6 +1,6 @@
 id = "pdf-tools"
 name = "PDF Tools"
-version = "0.3.1"
+version = "0.3.2"
 description = "Merge PDFs, extract text, and export pages as PNG"
 entry = "spark_plugin_pdf_tools.wasm"
 trigger = "pdf"

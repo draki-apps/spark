@@ -1,6 +1,6 @@
 id = "web-clipper"
 name = "Web Clipper"
-version = "0.3.1"
+version = "0.3.2"
 description = "Strip tracking params and clip active browser tabs as Markdown"
 entry = "spark_plugin_web_clipper.wasm"
 trigger = "clip"

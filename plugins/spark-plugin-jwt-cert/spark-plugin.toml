@@ -1,6 +1,6 @@
 id = "jwt-cert"
 name = "JWT & Certificates"
-version = "0.3.1"
+version = "0.3.2"
 description = "Decode JWT tokens and inspect X.509 certificates"
 entry = "spark_plugin_jwt_cert.wasm"
 trigger = "jwt"

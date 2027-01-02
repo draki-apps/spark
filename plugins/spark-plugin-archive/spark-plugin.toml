@@ -1,6 +1,6 @@
 id = "archive-compress"
 name = "Archive & Compress"
-version = "0.3.1"
+version = "0.3.2"
 description = "Zip files and folders, optionally encrypted, or extract a .zip"
 entry = "spark_plugin_archive.wasm"
 trigger = "zip"

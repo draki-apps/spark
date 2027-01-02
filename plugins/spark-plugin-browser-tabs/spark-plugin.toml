@@ -1,6 +1,6 @@
 id = "browser-tabs"
 name = "Browser Tabs"
-version = "0.3.1"
+version = "0.3.2"
 description = "Search and switch open tabs across running browsers"
 entry = "spark_plugin_browser_tabs.wasm"
 trigger = "tab"
