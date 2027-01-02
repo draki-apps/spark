@@ -1,6 +1,6 @@
 id = "window-manager"
 name = "Window Management"
-version = "0.3.1"
+version = "0.3.2"
 description = "Snap, center, maximize, and move the frontmost window"
 entry = "spark_plugin_window_manager.wasm"
 trigger = "wm"

@@ -1,6 +1,6 @@
 id = "tailscale"
 name = "Tailscale"
-version = "0.3.1"
+version = "0.3.2"
 description = "Search Tailscale peers and copy tailnet addresses"
 entry = "spark_plugin_tailscale.wasm"
 trigger = "ts"

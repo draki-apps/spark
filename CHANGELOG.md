@@ -1,5 +1,89 @@
 # Changelog
 
+## [0.3.2](https://github.com/draki-apps/spark/compare/v0.3.1...v0.3.2) (2027-01-02)
+
+
+### Features
+
+* **ai:** add multi-provider Quick AI streaming engine, keychain secrets, presets, and settings UI ([c2e4986](https://github.com/draki-apps/spark/commit/c2e49865b810409a775bb64214a655e1731e2af9))
+* **buffer,autostart,os-system:** add active-dir buffer copy/move, Linux AppImage autostart guard, and 3-OS daily controls ([19a3834](https://github.com/draki-apps/spark/commit/19a383453797403dac6420c02dc784c063d8a586))
+* **cap:** harden accessibility and browser capability bounds and snapshots ([02ea1dc](https://github.com/draki-apps/spark/commit/02ea1dc9b29f70441c14e8e56e7c84dc60ecece0))
+* **core,fs,exec:** add Windows and Linux GNOME app indexing, system commands, file buffer, and capability parity ([f4a6ecf](https://github.com/draki-apps/spark/commit/f4a6ecfdc091f5af98a305210aeeecfe956fd5e6))
+* **core:** add bounded file search cache, zero-alloc pinyin lookup, and websearch/preferences hardening ([d40f0bc](https://github.com/draki-apps/spark/commit/d40f0bcea8b50197f69b66170d09a7f0934555b9))
+* **draki:** upgrade to Draki v0.3.0, unify /settings/help route, and adopt Release JSON-RPC DevTools ([cadc2a7](https://github.com/draki-apps/spark/commit/cadc2a7cd63d3fde08e7b7655f49d433179e703c))
+* **focus,context,ax:** add Windows and Linux GNOME frontmost focus, paste, active context, and window management parity ([819fa50](https://github.com/draki-apps/spark/commit/819fa50e3168da7237012980c74c5112252e9152))
+* **history:** add Stage 1 Zsh-style persistent query history core engine ([ed92f7a](https://github.com/draki-apps/spark/commit/ed92f7aa753c308e460282f413c8729c0a4eba4d))
+* **history:** add Zsh-style Ctrl+R reverse search overlay, Alt+Up/Down recall, ghost completions, and settings controls ([071c0f8](https://github.com/draki-apps/spark/commit/071c0f857a02ba80044d203d65f8dcf1f82811ad))
+* **hotkeys,onboarding,permissions:** add cross-os onboarding, live hotkey rebinding, and helper diagnostics ([44a23be](https://github.com/draki-apps/spark/commit/44a23be9332c3bfb02c803c519318d6df1eff1e6))
+* **icons:** add Windows and Linux GNOME native app icon extraction and caching ([915e020](https://github.com/draki-apps/spark/commit/915e020e5af91437fa62d5b3b225f4f2deeb17e3))
+* **launcher,ux:** add stacked layered context switcher visual cue and manifest-driven switch ring ([fba3aee](https://github.com/draki-apps/spark/commit/fba3aee385948b54dc5ee8d40c7990068b364d65))
+* **notes,webdav:** add shared Quick Notes store, ETag conflict-safe notes sync, and background auto-sync ([40d4bf8](https://github.com/draki-apps/spark/commit/40d4bf85aab319d98329dc9538d43738c1c71000))
+* **notes:** add floating Quick Notes /notes multi-window workspace, checklist persistence, and live WebDAV sync ([6a49eab](https://github.com/draki-apps/spark/commit/6a49eab910b37e180d1752a602b2e47ba3d4f834))
+* **notes:** harden Markdown vault store, cached instant filtering, and workspace UX ([b2e630d](https://github.com/draki-apps/spark/commit/b2e630d8adb1f04aac97ddf6fb885ca13dd30c2a))
+* **plugin-host:** add lock-free OnceCell cache, zero-idle EpochLease, CancelOnDrop, and bounded KV/HTTP hardening ([cb04276](https://github.com/draki-apps/spark/commit/cb04276284560199103681550fee1991f38c1b4d))
+* **plugin-sdk:** harden UTF-8 truncation, zero-alloc search/AX hot paths, and WAL-consistent SQLite snapshots ([4ada74d](https://github.com/draki-apps/spark/commit/4ada74d65a159b97e4bb9d469fe9c26313a6af00))
+* **plugins,caps:** harden github, ocr-qr, window-manager, window-switcher, menu-bar, and media/fs/exec capabilities ([6a9e826](https://github.com/draki-apps/spark/commit/6a9e8269c03f169394b035d3762f978e01d532eb))
+* **plugins,notes:** add bundled spark-plugin-quick-notes scratchpad and markdown notes plugin ([1264512](https://github.com/draki-apps/spark/commit/12645121a92130df3c631eb6feb95aaf17810988))
+* **plugins:** add KV caching, fuzzy ranking, and cross-os hardening for devops and browser plugins ([95c3d4e](https://github.com/draki-apps/spark/commit/95c3d4eb5e14062118a2304d9d1962d694810674))
+* **plugins:** expand bundled WASM plugins for Windows and Linux GNOME parity ([48bd30e](https://github.com/draki-apps/spark/commit/48bd30e4199ba1bb2a34b87a1f5b291f7c0574b1))
+* **plugins:** harden and polish color, case, jwt-cert, hash, pdf-tools, archive, port-killer, and ssh ([5cf5703](https://github.com/draki-apps/spark/commit/5cf5703a015de70606745376da7582a81b357248))
+* **plugins:** upgrade emoji, editor-projects, bitwarden, pkg-registry, devtools, and live-grep ([7a9b782](https://github.com/draki-apps/spark/commit/7a9b782e28626dd6ba0a91b316bc3bbbc385f53c))
+* **preview,browser:** add Windows and Linux GNOME thumbnail and live browser tab parity ([34a8d75](https://github.com/draki-apps/spark/commit/34a8d75ca5c8f6f9a59d92177308ec434eeb1e3a))
+* **preview,grep:** add rich non-file split previews, universal close control, and multi-span grep highlighting ([bfbc6d5](https://github.com/draki-apps/spark/commit/bfbc6d588a91bd035ad6a31fbe2860f60f0133c6))
+* **search,frecency:** add SQLite frecency, 0ms local search, app pinyin, calc = prefix, and help search ([72f7b90](https://github.com/draki-apps/spark/commit/72f7b9006a7dd86bf1ff7b6e167572003db3cf48))
+* **secrets,media,ocr:** add Windows Credential Manager, GNOME Keyring, and portal eyedropper/OCR parity ([5cca43a](https://github.com/draki-apps/spark/commit/5cca43aab2670f263fa13e9f4b3d1f2c522a6a75))
+* **secrets:** harden identifier/payload bounds, volatile zeroization, and cross-OS error mapping ([b43b63e](https://github.com/draki-apps/spark/commit/b43b63e72b8c0c178abee27ff7fad10cc12a25b2))
+* **shell:** add Quick Notes tray action and harden autostart and hotkeys ([a31a59b](https://github.com/draki-apps/spark/commit/a31a59ba14941c7547813a36442834b60a6a9fa1))
+* **ui:** replace stacked deck Tab context switcher with flat pill strip ([ec19d16](https://github.com/draki-apps/spark/commit/ec19d1658c16d792edccac0d578e89f46f584082))
+* **updater,calc,stores:** harden differential updater rollback/verification, calculator precision, and atomic stores ([1af1c1b](https://github.com/draki-apps/spark/commit/1af1c1b8d956fe6b97c2d39c3cec670825f0e4fc))
+* **updater,release:** enable real updater-plus differential updates with cached baseline and signed rsyncable .app.tar.gz ([9bee981](https://github.com/draki-apps/spark/commit/9bee98176b4bd1b6d0badf124c51bb0b7b6d5e7f))
+* **web-preview,website:** upgrade interactive v0.4 WASM showcase and add bilingual EN/ZH portal ([adc79ab](https://github.com/draki-apps/spark/commit/adc79ab0f8b4562606b07d93046b95d52234127c))
+* **web-preview:** add interactive Quick Notes workspace and Zsh-style query history showcase ([1a20c63](https://github.com/draki-apps/spark/commit/1a20c630f796d9824ac1b8a49ff9ce255af18055))
+* **website:** add slanted Light/Dark screenshot comparison gallery and align flat Tab copy ([aa186bc](https://github.com/draki-apps/spark/commit/aa186bc34a70db0aa3a834466658eaabb10ab1aa))
+* **website:** integrate desensitized native macOS GPUI screenshots showcase ([73705d1](https://github.com/draki-apps/spark/commit/73705d162065ff0a1303b57aa457713a6456e667))
+* **website:** polish v0.4 portal copy, downloads metadata, and docs QA ([5c68f14](https://github.com/draki-apps/spark/commit/5c68f1459892abeeec16efb5a0f047a17f48a28d))
+
+
+### Bug Fixes
+
+* **ci,bdd:** fix cross-os trigger pill assertions, permission row matching, and fixture isolation ([3d33d77](https://github.com/draki-apps/spark/commit/3d33d77e4c54d52f2a19ac02bd6018520d399861))
+* **ci,wasm,bdd:** resolve Windows clippy lints, snippets WASM dead-code warning, and WebDAV BDD scroll-before-click ([a01913e](https://github.com/draki-apps/spark/commit/a01913e5bd9de85d36976a8186f275d4852f4cfc))
+* **ci:** harden Linux preview/reload tests and Windows WebDAV sync BDD ([66725ab](https://github.com/draki-apps/spark/commit/66725abef4c3d5ec656736fefa03b7527a26e5fd))
+* **ci:** resolve Linux and Windows clippy dead-code and unused-import lints ([c942efd](https://github.com/draki-apps/spark/commit/c942efda32ce031f6d45a17d5ee07477e39e163c))
+* **ci:** resolve WASM plugin warnings, AI grok alias routing, cross-OS cfg lints, and updater timeout race ([e8a9d16](https://github.com/draki-apps/spark/commit/e8a9d1653f36a8086a8ffe92dac755e09b80780d))
+* **clipboard:** enforce password-manager exclusion, concealed markers, pin/delete/image-paste, and 1000-cap OCR ([9345571](https://github.com/draki-apps/spark/commit/934557141a98e0aaecbc0983495ac2a8c46bdda8))
+* **context,focus:** prevent pre-summon focus race, harden Win32 PEB/EnumWindows, and sanitize Nautilus paths ([e5179c3](https://github.com/draki-apps/spark/commit/e5179c3c868644b1974a58d7860e0d056859746e))
+* **core:** gate unused unix_parsers and subproc test imports for non-macos clippy ([0d06e59](https://github.com/draki-apps/spark/commit/0d06e597fae10aa6180682fdf208bf079de5f7e7))
+* **cross-os:** fix Win32 DIBits UB, XDG trash dates, secret encoding, and buffer locking ([d12eae9](https://github.com/draki-apps/spark/commit/d12eae93367c9da863a0796e732a319cb0267a9a))
+* **cross-os:** resolve linux home_dir compile error and cross-target clippy warnings ([866d68d](https://github.com/draki-apps/spark/commit/866d68d408ced42bb5f2d12833bf3d6398a49e3f))
+* **host,updater,ax,browser:** fix windows subsystem, release signing, cross-os clippy, cdp browser, and gnome 49 ax ([155eaef](https://github.com/draki-apps/spark/commit/155eaef851808fb9b7254c5b02606d0fb19cf7f5))
+* **launcher,ux:** fix cross-os Ctrl+K/Ctrl+P, action drawer digits, tiered Esc, single-click preview, and OS glyphs ([156d2ba](https://github.com/draki-apps/spark/commit/156d2ba7aab7f6764b59f2a27817ea4faa0b7ddc))
+* **plugins,host:** split wasm execute timeouts, tighten require_context, and fix totp/qr/snippets/quicklinks ([099be00](https://github.com/draki-apps/spark/commit/099be00a2a4e9ab2d5f39afd97f6e3988081f0c3))
+* **plugins:** harden editor-projects scope, ssh/docker/k8s launchers, os-system winrt/com, and process-manager ([371d6de](https://github.com/draki-apps/spark/commit/371d6deb58075569e96400cc22e8fa4546863c74))
+* **scripts:** restore executable mode on sign-macos-bundle.sh ([c10c9d2](https://github.com/draki-apps/spark/commit/c10c9d26fb754a13455b7bd99c22bc0a6f6367eb))
+* **security,host,caps,plugins:** harden plugin action boundaries, atomic keychain upsert, SSRF DNS validation, and subprocess bounds ([e2d6e15](https://github.com/draki-apps/spark/commit/e2d6e157410b43f8a53349889d6b3140c21ffe87))
+* **security,webdav,github:** migrate WebDAV and GitHub credentials to OS keychain and enforce HTTPS ([39ac83f](https://github.com/draki-apps/spark/commit/39ac83fa29d69a28de3c5c87582f13075f96b9bc))
+* **ui,i18n,search:** resolve 17 live macOS visual QA issues across launcher, settings, and status hints ([5286b2d](https://github.com/draki-apps/spark/commit/5286b2d5739a1b32359d3ad7a27a656625dc23c8))
+* **web-preview,website:** fix UTF-8 panics, hsl colors, theme sync, font bloat, and v0.3.1 site links ([4c3c1cd](https://github.com/draki-apps/spark/commit/4c3c1cd9747dba9e9698f01ac53cbbec3dbc411f))
+
+
+### Performance Improvements
+
+* **context,focus:** optimize summon-to-paint context probing and fix Windows FFI clippy lint ([c18bafd](https://github.com/draki-apps/spark/commit/c18bafd9065e8ac6a6360e09d2e82af7d2f5b175))
+* **core:** eliminate keystroke allocations in history store and calculator parser ([3afde2f](https://github.com/draki-apps/spark/commit/3afde2fbcce7d1a6798cee1705e62c6dbcdf765a))
+* **core:** harden AI streaming, SQLite stores, context ranking, file buffer, and i18n ([a8296ad](https://github.com/draki-apps/spark/commit/a8296ad45b1dcc54cba17fc0d10abbd11fd075dd))
+* **core:** harden search debounce bounds, allocator setup, session parsing, and model tests ([64ec568](https://github.com/draki-apps/spark/commit/64ec56896abdd62bcac807be31b3f2ac397d7e7b))
+* **core:** optimize apps indexing, clipboard burst handling, and webdav sync determinism ([3016b4f](https://github.com/draki-apps/spark/commit/3016b4ffb50afbada7330ea3372399cbb58a34c6))
+* **core:** reduce Tier-1 search allocations and harden system commands and hotkey setup ([d441c23](https://github.com/draki-apps/spark/commit/d441c2345518a6e674f2b87136c77d5cd06fd122))
+* **host:** harden app icon cache bounds, plugin hub state writes, and settings host ([ff36848](https://github.com/draki-apps/spark/commit/ff368488f8505c4e6feeba066a00da1fe33b7edb))
+* **icons,ax,browser:** add zero-syscall warm icon cache and bounded ax/cdp subprocess probing ([e4f794c](https://github.com/draki-apps/spark/commit/e4f794c9f0399e035384d4f23727771f3c53933b))
+* **launcher,core,ax:** cache plugin triggers, unlock icon extraction with timeouts, and optimize search hot path ([c01a8e7](https://github.com/draki-apps/spark/commit/c01a8e7f8057e8e820f204ad802c722efe8810c7))
+* **plugins:** eliminate allocations and in-place image copies across batch C plugins ([87c7945](https://github.com/draki-apps/spark/commit/87c7945715b26d24aa8f9bdbc2e4d1bbdb48ed81))
+* **plugins:** eliminate hot-path allocations across top 10 bundled plugins ([408cdd6](https://github.com/draki-apps/spark/commit/408cdd64746eae49234c63ade97b0d0be000d8f6))
+* **plugins:** optimize search scoring and ascii matching across batch B plugins ([a29ec79](https://github.com/draki-apps/spark/commit/a29ec79f8895f805b8c08424c76f7b2a669bfa80))
+* **preview:** add bounded LRU caches, filesystem/ZIP guards, and OCR subprocess hardening ([fda631d](https://github.com/draki-apps/spark/commit/fda631dbb0b9ff64b3a2871a1fd82fa74a11052f))
+* **search,clipboard:** add 0ms Tier-1 local search fast path and hidden pasteboard idle backoff ([9ca7af3](https://github.com/draki-apps/spark/commit/9ca7af3012bc53313ed6c11fe0d1c130bb87b892))
+
 ## [0.3.1](https://github.com/draki-apps/spark/compare/v0.3.0...v0.3.1) (2027-01-01)
 
 

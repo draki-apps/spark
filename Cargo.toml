@@ -17,7 +17,7 @@ members = [
 exclude = ["plugins"]
 
 [workspace.package]
-version = "0.3.1"
+version = "0.3.2"
 edition = "2024"
 license = "GPL-2.0-only"
 repository = "https://github.com/draki-apps/spark"

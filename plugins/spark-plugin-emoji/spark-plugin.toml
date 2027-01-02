@@ -1,6 +1,6 @@
 id = "emoji"
 name = "Emoji"
-version = "0.3.1"
+version = "0.3.2"
 description = "Search, paste, and copy Unicode emoji and symbols"
 entry = "spark_plugin_emoji.wasm"
 trigger = "em"

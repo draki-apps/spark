@@ -1,6 +1,6 @@
 id = "bookmarks"
 name = "Bookmarks"
-version = "0.3.1"
+version = "0.3.2"
 description = "Search Chrome, Chromium, Arc, Brave, Edge, Vivaldi, and Firefox bookmarks"
 entry = "spark_plugin_bookmarks.wasm"
 trigger = "bm"

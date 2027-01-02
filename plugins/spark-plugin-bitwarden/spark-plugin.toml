@@ -1,6 +1,6 @@
 id = "bitwarden"
 name = "Bitwarden"
-version = "0.3.1"
+version = "0.3.2"
 description = "Search a Bitwarden vault and copy logins on demand"
 entry = "spark_plugin_bitwarden.wasm"
 trigger = "bw"

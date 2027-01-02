@@ -1,6 +1,6 @@
 id = "color-picker"
 name = "Color Picker"
-version = "0.3.1"
+version = "0.3.2"
 description = "Convert and preview HEX, RGB, HSL, and OKLCH colors"
 entry = "spark_plugin_color.wasm"
 trigger = "color"

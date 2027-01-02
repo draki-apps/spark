@@ -1,6 +1,6 @@
 id = "os-system"
 name = "System"
-version = "0.3.1"
+version = "0.3.2"
 description = "Appearance, Wi-Fi, Bluetooth, audio, mic, media, Focus, Dock, Finder, and keep-awake controls"
 entry = "spark_plugin_os_system.wasm"
 trigger = "sys"

@@ -1,6 +1,6 @@
 id = "github"
 name = "GitHub"
-version = "0.3.1"
+version = "0.3.2"
 description = "Search GitHub repositories, issues, and pull requests"
 entry = "spark_plugin_github.wasm"
 trigger = "gh"

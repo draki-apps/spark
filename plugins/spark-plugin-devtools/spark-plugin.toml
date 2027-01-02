@@ -1,6 +1,6 @@
 id = "devtools"
 name = "Devtools"
-version = "0.3.1"
+version = "0.3.2"
 description = "Offline developer utilities for UUID, encoding, hashes, color, time, and JSON"
 entry = "spark_plugin_devtools.wasm"
 trigger = "dev"

@@ -1,6 +1,6 @@
 id = "ssh-connect"
 name = "SSH Connect"
-version = "0.3.1"
+version = "0.3.2"
 description = "Search ~/.ssh/config hosts and connect in terminal"
 entry = "spark_plugin_ssh.wasm"
 trigger = "ssh"

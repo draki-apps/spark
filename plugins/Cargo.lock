@@ -614,14 +614,14 @@ checksum = "b6aa7f1a21ff270100763253ce249fb77ec7838eb9cf1607f9ce5c900478484e"
 
 [[package]]
 name = "spark-plugin-ai"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "spark-plugin-guest",
 ]
 
 [[package]]
 name = "spark-plugin-archive"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "serde",
  "serde_json",
@@ -630,7 +630,7 @@ dependencies = [
 
 [[package]]
 name = "spark-plugin-bitwarden"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "serde_json",
  "spark-plugin-guest",
@@ -639,7 +639,7 @@ dependencies = [
 
 [[package]]
 name = "spark-plugin-bookmarks"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "serde_json",
  "spark-plugin-guest",
@@ -647,7 +647,7 @@ dependencies = [
 
 [[package]]
 name = "spark-plugin-browser-history"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "serde_json",
  "spark-plugin-guest",
@@ -655,7 +655,7 @@ dependencies = [
 
 [[package]]
 name = "spark-plugin-browser-tabs"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "serde_json",
  "spark-plugin-guest",
@@ -663,21 +663,21 @@ dependencies = [
 
 [[package]]
 name = "spark-plugin-case"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "spark-plugin-guest",
 ]
 
 [[package]]
 name = "spark-plugin-color"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "spark-plugin-guest",
 ]
 
 [[package]]
 name = "spark-plugin-devtools"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "getrandom 0.4.4",
  "serde_json",
@@ -686,14 +686,14 @@ dependencies = [
 
 [[package]]
 name = "spark-plugin-docker"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "spark-plugin-guest",
 ]
 
 [[package]]
 name = "spark-plugin-editor-projects"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "serde",
  "serde_json",
@@ -703,14 +703,14 @@ dependencies = [
 
 [[package]]
 name = "spark-plugin-emoji"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "spark-plugin-guest",
 ]
 
 [[package]]
 name = "spark-plugin-github"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "serde",
  "serde_json",
@@ -719,7 +719,7 @@ dependencies = [
 
 [[package]]
 name = "spark-plugin-guest"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "nucleo-matcher",
  "wit-bindgen 0.64.1",
@@ -727,7 +727,7 @@ dependencies = [
 
 [[package]]
 name = "spark-plugin-hash"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "crown",
  "spark-plugin-guest",
@@ -735,7 +735,7 @@ dependencies = [
 
 [[package]]
 name = "spark-plugin-image-tools"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "image",
  "spark-plugin-guest",
@@ -743,7 +743,7 @@ dependencies = [
 
 [[package]]
 name = "spark-plugin-jwt-cert"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "anyhow",
  "crown",
@@ -753,7 +753,7 @@ dependencies = [
 
 [[package]]
 name = "spark-plugin-k8s"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "serde",
  "serde_json",
@@ -762,21 +762,21 @@ dependencies = [
 
 [[package]]
 name = "spark-plugin-kill-process"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "spark-plugin-guest",
 ]
 
 [[package]]
 name = "spark-plugin-live-grep"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "spark-plugin-guest",
 ]
 
 [[package]]
 name = "spark-plugin-menu-bar"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "serde_json",
  "spark-plugin-guest",
@@ -784,7 +784,7 @@ dependencies = [
 
 [[package]]
 name = "spark-plugin-ocr-qr"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "image",
  "rqrr",
@@ -794,14 +794,14 @@ dependencies = [
 
 [[package]]
 name = "spark-plugin-os-system"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "spark-plugin-guest",
 ]
 
 [[package]]
 name = "spark-plugin-pdf-tools"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "serde_json",
  "spark-plugin-guest",
@@ -809,7 +809,7 @@ dependencies = [
 
 [[package]]
 name = "spark-plugin-pkg-registry"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "serde",
  "serde_json",
@@ -819,21 +819,21 @@ dependencies = [
 
 [[package]]
 name = "spark-plugin-port-killer"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "spark-plugin-guest",
 ]
 
 [[package]]
 name = "spark-plugin-process-manager"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "spark-plugin-guest",
 ]
 
 [[package]]
 name = "spark-plugin-qr"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "qrcode",
  "spark-plugin-guest",
@@ -842,7 +842,7 @@ dependencies = [
 
 [[package]]
 name = "spark-plugin-quick-notes"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "serde",
  "serde_json",
@@ -851,7 +851,7 @@ dependencies = [
 
 [[package]]
 name = "spark-plugin-quicklinks"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "serde",
  "serde_json",
@@ -860,7 +860,7 @@ dependencies = [
 
 [[package]]
 name = "spark-plugin-snippets"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "serde",
  "serde_json",
@@ -869,14 +869,14 @@ dependencies = [
 
 [[package]]
 name = "spark-plugin-ssh"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "spark-plugin-guest",
 ]
 
 [[package]]
 name = "spark-plugin-tailscale"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "serde_json",
  "spark-plugin-guest",
@@ -884,14 +884,14 @@ dependencies = [
 
 [[package]]
 name = "spark-plugin-tmux"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "spark-plugin-guest",
 ]
 
 [[package]]
 name = "spark-plugin-totp-vault"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "crown",
  "serde",
@@ -902,7 +902,7 @@ dependencies = [
 
 [[package]]
 name = "spark-plugin-translate"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "serde_json",
  "spark-plugin-guest",
@@ -910,7 +910,7 @@ dependencies = [
 
 [[package]]
 name = "spark-plugin-web-clipper"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "serde",
  "serde_json",
@@ -920,14 +920,14 @@ dependencies = [
 
 [[package]]
 name = "spark-plugin-window-manager"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "spark-plugin-guest",
 ]
 
 [[package]]
 name = "spark-plugin-window-switcher"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "serde_json",
  "spark-plugin-guest",
